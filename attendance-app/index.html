@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Attendance Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>QR Attendance Dashboard</h1>
+            <p>Automation Testing Demo Project</p>
+        </div>
+
+        <div class="card input-card">
+
+            <h2>Scan QR Code</h2>
+
+            <div class="input-group">
+                <input type="text"
+                       id="qrInput"
+                       placeholder="Enter Student QR Code">
+
+                <button onclick="markAttendance()">
+                    Mark Attendance
+                </button>
+            </div>
+
+            <div id="message"></div>
+
+        </div>
+
+        <div class="summary-container">
+
+            <div class="summary-card">
+                <h3>Total Present</h3>
+                <p id="totalPresent">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Last Scan</h3>
+                <p id="lastScan">-</p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Attendance Records</h2>
+
+            <table id="attendanceTable">
+
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
